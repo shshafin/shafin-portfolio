@@ -1,0 +1,33 @@
+{
+  "programmingLanguages": [
+    "JavaScript",
+    "TypeScript"
+  ],
+  "frontend": [
+    "React",
+    "Next.js",
+    "Tailwind CSS",
+    "Axios",
+    "TanStack Query",
+    "Redux",
+    "Laravel Blade"
+  ],
+  "backend": [
+    "Node.js",
+    "Express",
+    "Mongoose",
+    "JWT",
+    "Firebase",
+    "GitHub Actions"
+  ],
+  "database": [
+    "MongoDB"
+  ],
+  "softSkills": [
+    "Teamwork",
+    "Problem-Solving",
+    "Adaptability",
+    "Time Management",
+    "Strategy"
+  ]
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "tiresdash",
+    "title": "TiresDash",
+    "description": "B2B & B2C tire and wheel platform with repair, installation, and purchase services. Features include appointment booking, fleet & individual workflows, multi-layer filtering, deals & promotions, vehicle-specific suggestions, and integrated blog.",
+    "technologies": ["MongoDB", "TypeScript", "Express.js", "Next.js"],
+    "liveLink": "https://tiresdash-client.vercel.app/",
+    "frontendRepo": "https://github.com/shshafin/tiresdash-client",
+    "backendRepo": "https://github.com/shshafin/tiresdash-app-server",
+    "features": [
+      "Appointment booking system",
+      "Fleet & individual workflows",
+      "Multi-layer filtering",
+      "Deals & promotions",
+      "Vehicle-specific suggestions",
+      "Integrated blog"
+    ]
+  },
+  {
+    "id": "thefognews",
+    "title": "The Fog News",
+    "description": "Dynamic news portal delivering real-time updates, e-paper, multimedia, and recruitment system. Features include job posting by companies with auto-forwarding of applications, climate, weather, share market updates, quizzes, polls, and multimedia support.",
+    "technologies": ["MongoDB", "TypeScript", "Express.js", "Next.js"],
+    "liveLink": "https://fog-news-client.vercel.app/",
+    "frontendRepo": "https://github.com/shshafin/fog-news-client",
+    "backendRepo": "https://github.com/shshafin/fog-news-server",
+    "features": [
+      "Real-time news updates",
+      "E-paper functionality",
+      "Job posting & recruitment",
+      "Climate & weather updates",
+      "Share market integration",
+      "Interactive quizzes & polls",
+      "Multimedia support"
+    ]
+  }
+]

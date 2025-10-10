@@ -1,0 +1,54 @@
+[
+  {
+    "id": "marceline-studios",
+    "company": "Marceline Studios",
+    "role": "Founder & Full-Stack Developer",
+    "period": "Jan 2025 - Present",
+    "description": "Handled both frontend and backend using Next.js and MERN stack. Implemented modern UI/UX, responsive designs, and SEO best practices.",
+    "responsibilities": [
+      "Full stack development with Next.js and MERN stack",
+      "Modern UI/UX implementation",
+      "Responsive design development",
+      "SEO optimization"
+    ]
+  },
+  {
+    "id": "adexcell",
+    "company": "Adexcell",
+    "role": "Founder & Full-Stack Developer",
+    "period": "Sep 2024 - Present",
+    "description": "Full stack development with Next.js and MERN stack. Managed projects end-to-end, optimized for performance, responsiveness, and SEO.",
+    "responsibilities": [
+      "End-to-end project management",
+      "Performance optimization",
+      "Responsive design implementation",
+      "SEO best practices"
+    ]
+  },
+  {
+    "id": "pro-it-park",
+    "company": "Pro IT Park",
+    "role": "Full-Stack Developer",
+    "period": "July 2023 - April 2024",
+    "description": "Managed frontend with React and Laravel Blade, backend with Node.js. Ensured full MERN stack functionality and optimized project performance.",
+    "responsibilities": [
+      "Frontend development with React and Laravel Blade",
+      "Backend development with Node.js",
+      "MERN stack implementation",
+      "Performance optimization"
+    ]
+  },
+  {
+    "id": "3c-studio",
+    "company": "3c Studio",
+    "role": "Frontend Developer",
+    "period": "May 2022 - Sep 2023",
+    "description": "Handled frontend development using React and Laravel Blade. Implemented responsive UI/UX and modern web interfaces.",
+    "responsibilities": [
+      "Frontend development with React",
+      "Laravel Blade templating",
+      "Responsive UI/UX implementation",
+      "Modern web interface design"
+    ]
+  }
+]
