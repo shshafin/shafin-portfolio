@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Md Sadnan Hossen Shafin" }],
   creator: "Md Sadnan Hossen Shafin",
-  metadataBase: new URL("https://your-domain.com"),
+  metadataBase: new URL("https://shafin-portfolio-psi.vercel.app/"),
   openGraph: {
     title: "Md Sadnan Hossen Shafin - Full Stack Developer",
     description:
