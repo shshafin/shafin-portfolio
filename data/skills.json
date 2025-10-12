@@ -1,8 +1,5 @@
 {
-  "programmingLanguages": [
-    "JavaScript",
-    "TypeScript"
-  ],
+  "programmingLanguages": ["JavaScript", "TypeScript"],
   "frontend": [
     "React",
     "Next.js",
@@ -20,9 +17,7 @@
     "Firebase",
     "GitHub Actions"
   ],
-  "database": [
-    "MongoDB"
-  ],
+  "database": ["MongoDB"],
   "softSkills": [
     "Teamwork",
     "Problem-Solving",
